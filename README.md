@@ -1,14 +1,30 @@
 # Hi there, I'm Areeba Saleem 👋
 
-🎓 Computer Science Student | 💻 Web Developer | 🌐 Full Stack Enthusiast
+Backend Developer | AI Systems Engineer | Full Stack Developer
 
-Welcome to my GitHub profile! I'm Areeba Saleem, a computer science graduate from DHA Suffa University. Currently, I'm honing my skills as a web developer at Fiverr and Upwork, where I specialize in creating web calculators and interactive dashboards for clients. My passion for crafting seamless online experiences drives me to explore and innovate in the world of web development.
+I'm a Software Engineer based in Karachi, Pakistan, currently working on scalable backend systems, AI-powered applications, and cloud-native solutions.
 
-## 🚀 Skills and Tech Stack
+I specialize in building production-ready applications using Python, Node.js, FastAPI, and Google Cloud Platform, with hands-on experience in LLM workflows, multi-agent systems, and backend architecture design.
 
-- **Frontend:** HTML5, CSS3, JavaScript, Reactjs
-- **Backend:** Node.js, Express.js, Python
-- **Content Management Systems (CMS):** WordPress, Webflow, Weebly
+Currently working with:
+- Multi-agent AI systems using ADK
+- Vertex AI (Gemini) powered workflows
+- FastAPI & Express.js backend services
+- Event-driven systems with Pub/Sub & Dataflow
+- Docker, CI/CD, and cloud deployments on GCP
 
-I'm excited to be on a journey to becoming a full stack developer. My current focus is on mastering backend development to complement my frontend expertise and offer end-to-end solutions that empower users through technology.
+I also work as a freelance developer on Fiverr & Upwork, where I've delivered 50+ client projects including custom web applications, calculators, dashboards, and automation tools.
 
+## 🛠 Tech Stack
+
+**Languages:** Python, JavaScript, TypeScript, SQL  
+**Backend:** FastAPI, Flask, Node.js, Express.js  
+**Frontend:** React.js, Angular  
+**AI & Cloud:** ADK, Vertex AI, GCP, Pub/Sub, Dataflow, Cloud Run  
+**Databases:** PostgreSQL, MySQL, MongoDB  
+**Tools:** Docker, Git, GitHub, GitLab, Selenium, Postman, CI/CD
+
+## 📫 Connect With Me
+
+- GitHub: github.com/Areeba4427
+- LinkedIn: linkedin.com/in/areeba-saleem
