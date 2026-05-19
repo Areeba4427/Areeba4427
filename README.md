@@ -24,7 +24,3 @@ I also work as a freelance developer on Fiverr & Upwork, where I've delivered 50
 **Databases:** PostgreSQL, MySQL, MongoDB  
 **Tools:** Docker, Git, GitHub, GitLab, Selenium, Postman, CI/CD
 
-## 📫 Connect With Me
-
-- GitHub: github.com/Areeba4427
-- LinkedIn: linkedin.com/in/areeba-saleem
