@@ -1,26 +1,22 @@
-# Hi there, I'm Areeba Saleem 👋
+**Backend & AI Systems Engineer** · Karachi, Pakistan
 
-Backend Developer | AI Systems Engineer | Full Stack Developer
+I build production backend systems and AI-powered applications on Google Cloud: multi-agent LLM workflows, event-driven pipelines and scalable APIs.
 
-I'm a Software Engineer based in Karachi, Pakistan, currently working on scalable backend systems, AI-powered applications, and cloud-native solutions.
+### What I'm working on
+- Multi-agent AI systems with Google ADK and Vertex AI (Gemini)
+- Backend services in FastAPI and Express.js
+- Event-driven pipelines with Pub/Sub and Dataflow
+- Containerized deployments on Cloud Run with CI/CD
 
-I specialize in building production-ready applications using Python, Node.js, FastAPI, and Google Cloud Platform, with hands-on experience in LLM workflows, multi-agent systems, and backend architecture design.
+### Freelance
+50+ client projects delivered on Fiverr and Upwork: web applications, dashboards, calculators and automation tools.
 
-Currently working with:
-- Multi-agent AI systems using ADK
-- Vertex AI (Gemini) powered workflows
-- FastAPI & Express.js backend services
-- Event-driven systems with Pub/Sub & Dataflow
-- Docker, CI/CD, and cloud deployments on GCP
-
-I also work as a freelance developer on Fiverr & Upwork, where I've delivered 50+ client projects including custom web applications, calculators, dashboards, and automation tools.
-
-## 🛠 Tech Stack
-
-**Languages:** Python, JavaScript, TypeScript, SQL  
-**Backend:** FastAPI, Flask, Node.js, Express.js  
-**Frontend:** React.js, Angular  
-**AI & Cloud:** ADK, Vertex AI, GCP, Pub/Sub, Dataflow, Cloud Run  
-**Databases:** PostgreSQL, MySQL, MongoDB  
-**Tools:** Docker, Git, GitHub, GitLab, Selenium, Postman, CI/CD
-
+### Tech stack
+| | |
+|---|---|
+| **Languages** | Python, TypeScript, JavaScript, SQL |
+| **Backend** | FastAPI, Flask, Node.js, Express.js |
+| **Frontend** | React, Angular |
+| **AI & Cloud** | Google ADK, Vertex AI, GCP, Cloud Run, Pub/Sub, Dataflow |
+| **Databases** | PostgreSQL, MySQL, MongoDB |
+| **Tools** | Docker, Git, GitHub, GitLab, CI/CD, Postman, Selenium |
